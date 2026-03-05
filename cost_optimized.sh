@@ -447,7 +447,7 @@ EMAIL_BODY="<html>
 <p><b>Generated On:</b> $(date)</p>
 
 <p>Regards,<br>
-<b>Ascendeum DevOps</b></p>
+<b>DevOps Team</b></p>
 
 </body>
 </html>"
